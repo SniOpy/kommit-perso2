@@ -1,0 +1,27 @@
+# Dépendances
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Env
+.env
+.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS / éditeur
+.DS_Store
+Thumbs.db
+.idea/
+
+# Claude Code (config perso)
+.claude/settings.local.json
