@@ -25,3 +25,7 @@ Thumbs.db
 
 # Claude Code (config perso)
 .claude/settings.local.json
+
+# Repos de l'équipe (versionnés à part)
+kommit-frontend/
+kommit-backend/
